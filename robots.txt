@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://legaultluxegrouprealestate.com/sitemap.xml
+Sitemap: https://legaultluxegroup.com/sitemap.xml
