@@ -1,3 +1,8 @@
 {
-    "cleanUrls": true
+    "cleanUrls": true,
+    "redirects": [
+        { "source": "/terms", "destination": "https://pages.legaultluxegrouprealestate.com/terms", "permanent": true },
+        { "source": "/accessibility", "destination": "https://pages.legaultluxegrouprealestate.com/accessibility", "permanent": true },
+        { "source": "/fair-housing", "destination": "https://pages.legaultluxegrouprealestate.com/fair-housing", "permanent": true }
+    ]
 }
