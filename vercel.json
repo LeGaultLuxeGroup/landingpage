@@ -1,8 +1,100 @@
 {
     "cleanUrls": true,
     "redirects": [
-        { "source": "/terms", "destination": "https://pages.legaultluxegrouprealestate.com/terms", "permanent": true },
-        { "source": "/accessibility", "destination": "https://pages.legaultluxegrouprealestate.com/accessibility", "permanent": true },
-        { "source": "/fair-housing", "destination": "https://pages.legaultluxegrouprealestate.com/fair-housing", "permanent": true }
+        {
+            "source": "/terms",
+            "destination": "https://pages.legaultluxegrouprealestate.com/terms",
+            "permanent": true
+        },
+        {
+            "source": "/accessibility",
+            "destination": "https://pages.legaultluxegrouprealestate.com/accessibility",
+            "permanent": true
+        },
+        {
+            "source": "/fair-housing",
+            "destination": "https://pages.legaultluxegrouprealestate.com/fair-housing",
+            "permanent": true
+        },
+        {
+            "source": "/about",
+            "destination": "/#about",
+            "permanent": true
+        },
+        {
+            "source": "/contact",
+            "destination": "/#contact",
+            "permanent": true
+        },
+        {
+            "source": "/flood-zones-sarasota-fl-zone-ae-vs-x-mortgage-insurance-closing-2026",
+            "destination": "/flood-zones-sarasota-fl-ae-vs-x-sarasota-county-buyers-guide",
+            "permanent": true
+        },
+        {
+            "source": "/anna-maria-island-short-term-rental-rules-2026-buyers-guide",
+            "destination": "/anna-maria-island-vacation-rental-regulations-2026-buyers-investors-guide",
+            "permanent": true
+        },
+        {
+            "source": "/anna-maria-island-vacation-rental-rules-2026-buyers-guide",
+            "destination": "/anna-maria-island-vacation-rental-regulations-2026-buyers-investors-guide",
+            "permanent": true
+        },
+        {
+            "source": "/anna-maria-island-vacation-rental-rules-manatee-county-2026",
+            "destination": "/anna-maria-island-vacation-rental-regulations-2026-buyers-investors-guide",
+            "permanent": true
+        },
+        {
+            "source": "/clearwater-beach-condo-insurance-2026-buyers-guide",
+            "destination": "/clearwater-beach-condo-insurance-ho6-citizens-wind-mitigation-2026",
+            "permanent": true
+        },
+        {
+            "source": "/clearwater-beach-condo-insurance-2026",
+            "destination": "/clearwater-beach-condo-insurance-ho6-citizens-wind-mitigation-2026",
+            "permanent": true
+        },
+        {
+            "source": "/clearwater-beach-condo-sb4d-milestone-inspection-sirs-2026",
+            "destination": "/clearwater-beach-condo-sb4d-milestone-inspection-sirs-buyers-guide",
+            "permanent": true
+        },
+        {
+            "source": "/flood-zones-sarasota-county-fl-ae-vs-x-buyers-guide",
+            "destination": "/flood-zones-sarasota-fl-ae-vs-x-sarasota-county-buyers-guide",
+            "permanent": true
+        },
+        {
+            "source": "/flood-zones-siesta-key-fl-ae-ve-x-beachfront-condo-buyers-guide",
+            "destination": "/flood-zones-siesta-key-fl-ae-vs-ve-beachfront-condo-buyers-guide",
+            "permanent": true
+        },
+        {
+            "source": "/flood-zones-siesta-key-fl-ae-ve-x-luxury-beachfront-buyers-guide",
+            "destination": "/flood-zones-siesta-key-fl-ae-vs-ve-beachfront-condo-buyers-guide",
+            "permanent": true
+        },
+        {
+            "source": "/flood-zones-siesta-key-fl-beachfront-buyer-guide-2026",
+            "destination": "/flood-zones-siesta-key-fl-ae-vs-ve-beachfront-condo-buyers-guide",
+            "permanent": true
+        },
+        {
+            "source": "/florida-hometown-heroes-hillsborough-county-tampa-fl-2026",
+            "destination": "/florida-hometown-heroes-hillsborough-county-tampa-2026",
+            "permanent": true
+        },
+        {
+            "source": "/homeowners-insurance-sarasota-fl-buyers-guide-2026",
+            "destination": "/homeowners-insurance-sarasota-fl-citizens-wind-mitigation-buyers-guide-2026",
+            "permanent": true
+        },
+        {
+            "source": "/homeowners-insurance-tampa-fl-buyers-guide-2026",
+            "destination": "/homeowners-insurance-tampa-fl-citizens-wind-mitigation-buyers-guide-2026",
+            "permanent": true
+        }
     ]
 }
